@@ -1,0 +1,51 @@
+{
+	"name": "consensus-code",
+	"version": "1.0.0",
+	"description": "Build using a consensus of coding agents (e.g. Claude Code, Gemini, Codex) to make multi-step Compound Engineering easier and more repeatable",
+	"type": "module",
+	"bin": {
+		"consensus-code": "./dist/cli.js"
+	},
+	"exports": {
+		".": "./dist/index.js",
+		"./types": "./dist/types.js"
+	},
+	"files": [
+		"dist",
+		"README.md",
+		"LICENSE"
+	],
+	"scripts": {
+		"build": "tsc",
+		"dev": "tsc --watch",
+		"prepublishOnly": "pnpm build",
+		"lint": "eslint src --ext .ts",
+		"lint:fix": "eslint src --ext .ts --fix"
+	},
+	"dependencies": {
+		"commander": "^13.0.0"
+	},
+	"devDependencies": {
+		"@types/node": "^20.0.0",
+		"typescript": "^5.9.0"
+	},
+	"engines": {
+		"node": ">=18"
+	},
+	"keywords": [
+		"ai",
+		"orchestrator",
+		"claude",
+		"gemini",
+		"codex",
+		"cli",
+		"multi-agent",
+		"workflow"
+	],
+	"author": "",
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": ""
+	}
+}
